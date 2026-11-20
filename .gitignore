@@ -21,3 +21,4 @@ src/MI SITIO/
 *.save
 src/info.php
 src/prueba.php
+*.sql
