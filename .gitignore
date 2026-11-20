@@ -22,3 +22,6 @@ src/MI SITIO/
 src/info.php
 src/prueba.php
 *.sql
+!init.sql
+!init.sql
+!init.sql
