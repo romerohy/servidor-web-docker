@@ -1,0 +1,23 @@
+# Credenciales reales
+.env
+
+# Archivos temporales del editor
+*.swp
+*.swo
+*~
+
+# Dependencias instaladas (se regeneran con Composer)
+vendor/
+
+# Datos locales de MySQL (por si se montan carpetas locales)
+mysql_data/
+datos_mysql/
+
+# Archivos del sistema
+.DS_Store
+*.bak
+src/MI SITIO/
+*.nano
+*.save
+src/info.php
+src/prueba.php
